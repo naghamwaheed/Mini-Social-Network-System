@@ -1,0 +1,14 @@
+# Ignore build files
+/build/
+dist/
+nbproject/private/
+
+# Ignore compiled files
+*.class
+
+# Ignore logs
+*.log
+
+# Ignore OS files
+.DS_Store
+Thumbs.db
